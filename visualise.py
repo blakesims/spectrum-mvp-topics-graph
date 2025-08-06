@@ -78,21 +78,28 @@ for node in G.nodes():
     node_x.append(x)
     node_y.append(y)
     node_data = G.nodes[node]
-    node_colors.append(strand_colors.get(node_data["strand"], "#999999"))
+    
+    # Get node attributes with defaults
+    node_strand = node_data.get("strand", "Unknown")
+    node_name = node_data.get("name", node)  # Use node id as fallback
+    node_year = node_data.get("year_introduced", "N/A")
+    node_category = node_data.get("category", "N/A")
+    
+    node_colors.append(strand_colors.get(node_strand, "#999999"))
     node_text.append(
-        node_data["name"][:20] + "..."
-        if len(node_data["name"]) > 20
-        else node_data["name"]
+        node_name[:20] + "..."
+        if len(node_name) > 20
+        else node_name
     )
 
     # Create hover text
     in_edges = G.in_edges(node, data=True)
     out_edges = G.out_edges(node, data=True)
 
-    hover_text = f"<b>{node_data['name']}</b><br>"
-    hover_text += f"Strand: {node_data['strand']}<br>"
-    hover_text += f"Year Introduced: {node_data['year_introduced']}<br>"
-    hover_text += f"Category: {node_data['category']}<br><br>"
+    hover_text = f"<b>{node_name}</b><br>"
+    hover_text += f"Strand: {node_strand}<br>"
+    hover_text += f"Year Introduced: {node_year}<br>"
+    hover_text += f"Category: {node_category}<br><br>"
 
     if in_edges:
         hover_text += "<b>Prerequisites:</b><br>"
@@ -171,16 +178,16 @@ def get_prerequisites(node_id, recursive=True):
     """Get all prerequisites for a given topic"""
     if recursive:
         ancestors = nx.ancestors(G, node_id)
-        return [G.nodes[n]["name"] for n in ancestors]
+        return [G.nodes[n].get("name", n) for n in ancestors]
     else:
         predecessors = list(G.predecessors(node_id))
-        return [G.nodes[n]["name"] for n in predecessors]
+        return [G.nodes[n].get("name", n) for n in predecessors]
 
 
 def get_dependent_topics(node_id):
     """Get all topics that depend on this one"""
     descendants = nx.descendants(G, node_id)
-    return [G.nodes[n]["name"] for n in descendants]
+    return [G.nodes[n].get("name", n) for n in descendants]
 
 
 def find_isolated_topics():
@@ -188,7 +195,7 @@ def find_isolated_topics():
     isolated = []
     for node in G.nodes():
         if G.in_degree(node) == 0 and G.out_degree(node) == 0:
-            isolated.append(G.nodes[node]["name"])
+            isolated.append(G.nodes[node].get("name", node))
     return isolated
 
 
@@ -196,11 +203,11 @@ def get_year_progression(year):
     """Get all topics introduced in a specific year"""
     topics = []
     for node in G.nodes():
-        if G.nodes[node]["year_introduced"] == year:
+        if G.nodes[node].get("year_introduced") == year:
             topics.append(
                 {
-                    "name": G.nodes[node]["name"],
-                    "strand": G.nodes[node]["strand"],
+                    "name": G.nodes[node].get("name", node),
+                    "strand": G.nodes[node].get("strand", "Unknown"),
                     "prerequisites": len(list(G.predecessors(node))),
                 }
             )
@@ -212,9 +219,11 @@ print("Topics with most dependencies:")
 dependency_counts = [(node, len(list(nx.descendants(G, node)))) for node in G.nodes()]
 dependency_counts.sort(key=lambda x: x[1], reverse=True)
 for node, count in dependency_counts[:10]:
-    print(f"  {G.nodes[node]['name']}: {count} dependent topics")
+    node_name = G.nodes[node].get('name', node)
+    print(f"  {node_name}: {count} dependent topics")
 
 print("\nYear 7 Foundation Topics (no prerequisites):")
 for node in G.nodes():
-    if G.nodes[node]["year_introduced"] == 7 and G.in_degree(node) == 0:
-        print(f"  • {G.nodes[node]['name']}")
+    if G.nodes[node].get("year_introduced") == 7 and G.in_degree(node) == 0:
+        node_name = G.nodes[node].get('name', node)
+        print(f"  • {node_name}")
