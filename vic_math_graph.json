@@ -1,0 +1,2494 @@
+{
+  "nodes": [
+    {
+      "id": "nat_num_basic",
+      "name": "Natural Numbers: Counting & Ordering",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "foundations"
+    },
+    {
+      "id": "whole_num_ops",
+      "name": "Whole Number Operations: Add/Subtract",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "foundations"
+    },
+    {
+      "id": "whole_num_mult_div",
+      "name": "Whole Number Operations: Multiply/Divide",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "foundations"
+    },
+    {
+      "id": "place_value",
+      "name": "Place Value System",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "foundations"
+    },
+    {
+      "id": "factors_basic",
+      "name": "Factors & Multiples: Identification",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "number_theory"
+    },
+    {
+      "id": "primes_composite",
+      "name": "Prime & Composite Numbers",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "number_theory"
+    },
+    {
+      "id": "prime_factorisation",
+      "name": "Prime Factorisation",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "number_theory"
+    },
+    {
+      "id": "hcf_lcm",
+      "name": "HCF and LCM",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "number_theory"
+    },
+    {
+      "id": "integers_intro",
+      "name": "Integers: Number Line & Ordering",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "integers"
+    },
+    {
+      "id": "integers_add_sub",
+      "name": "Integers: Addition & Subtraction",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "integers"
+    },
+    {
+      "id": "integers_mult_div",
+      "name": "Integers: Multiplication & Division",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "integers"
+    },
+    {
+      "id": "integers_powers",
+      "name": "Integer Powers",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "integers"
+    },
+    {
+      "id": "frac_concepts",
+      "name": "Fractions: Basic Concepts & Equivalence",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_simplify",
+      "name": "Fractions: Simplification",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_compare_order",
+      "name": "Fractions: Comparing & Ordering",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_add_sub_same",
+      "name": "Fractions: Add/Subtract Same Denominators",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_add_sub_related",
+      "name": "Fractions: Add/Subtract Related Denominators",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_add_sub_diff",
+      "name": "Fractions: Add/Subtract Different Denominators",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_mult",
+      "name": "Fractions: Multiplication",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "frac_div",
+      "name": "Fractions: Division",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "fractions"
+    },
+    {
+      "id": "mixed_numbers",
+      "name": "Mixed Numbers: Operations",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "fractions"
+    },
+    {
+      "id": "decimals_place",
+      "name": "Decimals: Place Value",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "decimals"
+    },
+    {
+      "id": "decimals_compare",
+      "name": "Decimals: Comparing & Ordering",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "decimals"
+    },
+    {
+      "id": "decimals_add_sub",
+      "name": "Decimals: Addition & Subtraction",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "decimals"
+    },
+    {
+      "id": "decimals_mult_whole",
+      "name": "Decimals: Multiplication by Whole Numbers",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "decimals"
+    },
+    {
+      "id": "decimals_mult_dec",
+      "name": "Decimals: Multiplication by Decimals",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "decimals"
+    },
+    {
+      "id": "decimals_div",
+      "name": "Decimals: Division",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "decimals"
+    },
+    {
+      "id": "frac_dec_convert",
+      "name": "Fraction-Decimal Conversions",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "conversions"
+    },
+    {
+      "id": "percent_concept",
+      "name": "Percentages: Basic Concept",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "percentages"
+    },
+    {
+      "id": "percent_frac_dec",
+      "name": "Percentage-Fraction-Decimal Conversions",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "percentages"
+    },
+    {
+      "id": "percent_of_amount",
+      "name": "Percentages: Finding Percentage of Amount",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "percentages"
+    },
+    {
+      "id": "percent_increase_decrease",
+      "name": "Percentage Increase/Decrease",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "percentages"
+    },
+    {
+      "id": "percent_reverse",
+      "name": "Reverse Percentage Problems",
+      "strand": "Number",
+      "year_introduced": 9,
+      "category": "percentages"
+    },
+    {
+      "id": "ratio_concept",
+      "name": "Ratios: Basic Concept & Notation",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "ratios"
+    },
+    {
+      "id": "ratio_simplify",
+      "name": "Ratios: Simplification",
+      "strand": "Number",
+      "year_introduced": 7,
+      "category": "ratios"
+    },
+    {
+      "id": "ratio_divide",
+      "name": "Ratios: Dividing Quantities",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "ratios"
+    },
+    {
+      "id": "rates_concept",
+      "name": "Rates: Basic Concept",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "ratios"
+    },
+    {
+      "id": "rates_convert",
+      "name": "Rates: Unit Conversions",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "ratios"
+    },
+    {
+      "id": "proportion_direct",
+      "name": "Direct Proportion",
+      "strand": "Number",
+      "year_introduced": 8,
+      "category": "ratios"
+    },
+    {
+      "id": "proportion_inverse",
+      "name": "Inverse Proportion",
+      "strand": "Number",
+      "year_introduced": 9,
+      "category": "ratios"
+    },
+    {
+      "id": "scientific_notation",
+      "name": "Scientific Notation",
+      "strand": "Number",
+      "year_introduced": 9,
+      "category": "number_forms"
+    },
+    {
+      "id": "standard_form_ops",
+      "name": "Operations in Standard Form",
+      "strand": "Number",
+      "year_introduced": 9,
+      "category": "number_forms"
+    },
+    {
+      "id": "surds_intro",
+      "name": "Surds: Introduction & Simplification",
+      "strand": "Number",
+      "year_introduced": 9,
+      "category": "irrational"
+    },
+    {
+      "id": "surds_ops",
+      "name": "Surds: Operations",
+      "strand": "Number",
+      "year_introduced": 10,
+      "category": "irrational"
+    },
+    {
+      "id": "surds_rationalise",
+      "name": "Rationalising Denominators",
+      "strand": "Number",
+      "year_introduced": 10,
+      "category": "irrational"
+    },
+    {
+      "id": "index_laws_positive",
+      "name": "Index Laws: Positive Indices",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "indices"
+    },
+    {
+      "id": "index_laws_zero_neg",
+      "name": "Index Laws: Zero & Negative Indices",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "indices"
+    },
+    {
+      "id": "index_laws_fractional",
+      "name": "Fractional Indices",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "indices"
+    },
+    {
+      "id": "alg_notation",
+      "name": "Algebraic Notation & Conventions",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "basics"
+    },
+    {
+      "id": "alg_substitution",
+      "name": "Substitution into Expressions",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "basics"
+    },
+    {
+      "id": "like_terms",
+      "name": "Collecting Like Terms",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "manipulation"
+    },
+    {
+      "id": "expand_single",
+      "name": "Expanding: Single Brackets",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "manipulation"
+    },
+    {
+      "id": "expand_binomial",
+      "name": "Expanding: Binomial Products",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "manipulation"
+    },
+    {
+      "id": "expand_special",
+      "name": "Special Binomial Products",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "manipulation"
+    },
+    {
+      "id": "factor_common",
+      "name": "Factorising: Common Factors",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "manipulation"
+    },
+    {
+      "id": "factor_group",
+      "name": "Factorising: By Grouping",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "manipulation"
+    },
+    {
+      "id": "factor_quadratic_monic",
+      "name": "Factorising: Monic Quadratics",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "manipulation"
+    },
+    {
+      "id": "factor_quadratic_non_monic",
+      "name": "Factorising: Non-monic Quadratics",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "manipulation"
+    },
+    {
+      "id": "factor_difference_squares",
+      "name": "Difference of Squares",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "manipulation"
+    },
+    {
+      "id": "alg_fractions_simplify",
+      "name": "Algebraic Fractions: Simplification",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "algebraic_fractions"
+    },
+    {
+      "id": "alg_fractions_ops",
+      "name": "Algebraic Fractions: Operations",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "algebraic_fractions"
+    },
+    {
+      "id": "linear_eq_simple",
+      "name": "Linear Equations: One-step",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "equations"
+    },
+    {
+      "id": "linear_eq_two_step",
+      "name": "Linear Equations: Two-step",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "equations"
+    },
+    {
+      "id": "linear_eq_brackets",
+      "name": "Linear Equations: With Brackets",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "equations"
+    },
+    {
+      "id": "linear_eq_both_sides",
+      "name": "Linear Equations: Variables Both Sides",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "equations"
+    },
+    {
+      "id": "linear_eq_fractions",
+      "name": "Linear Equations: With Fractions",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "equations"
+    },
+    {
+      "id": "quadratic_eq_factor",
+      "name": "Quadratic Equations: By Factorising",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "equations"
+    },
+    {
+      "id": "quadratic_eq_formula",
+      "name": "Quadratic Formula",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "equations"
+    },
+    {
+      "id": "quadratic_eq_complete_square",
+      "name": "Completing the Square",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "equations"
+    },
+    {
+      "id": "simultaneous_substitution",
+      "name": "Simultaneous Equations: Substitution",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "equations"
+    },
+    {
+      "id": "simultaneous_elimination",
+      "name": "Simultaneous Equations: Elimination",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "equations"
+    },
+    {
+      "id": "inequalities_linear",
+      "name": "Linear Inequalities",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "inequalities"
+    },
+    {
+      "id": "inequalities_graphical",
+      "name": "Graphical Inequalities",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "inequalities"
+    },
+    {
+      "id": "coord_plane",
+      "name": "Coordinate Plane: Points & Quadrants",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "coordinate_geometry"
+    },
+    {
+      "id": "linear_patterns",
+      "name": "Linear Patterns & Rules",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "functions"
+    },
+    {
+      "id": "linear_graphs_table",
+      "name": "Linear Graphs: From Tables",
+      "strand": "Algebra",
+      "year_introduced": 7,
+      "category": "linear_functions"
+    },
+    {
+      "id": "linear_graphs_intercepts",
+      "name": "Linear Graphs: Using Intercepts",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "linear_functions"
+    },
+    {
+      "id": "gradient_concept",
+      "name": "Gradient: Concept & Calculation",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "linear_functions"
+    },
+    {
+      "id": "linear_form_gradient_intercept",
+      "name": "y = mx + c Form",
+      "strand": "Algebra",
+      "year_introduced": 8,
+      "category": "linear_functions"
+    },
+    {
+      "id": "linear_form_general",
+      "name": "General Form: ax + by + c = 0",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "linear_functions"
+    },
+    {
+      "id": "parallel_perpendicular",
+      "name": "Parallel & Perpendicular Lines",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "linear_functions"
+    },
+    {
+      "id": "midpoint_distance",
+      "name": "Midpoint & Distance Formulas",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "coordinate_geometry"
+    },
+    {
+      "id": "parabola_basic",
+      "name": "Parabolas: Basic Form y = x²",
+      "strand": "Algebra",
+      "year_introduced": 9,
+      "category": "quadratic_functions"
+    },
+    {
+      "id": "parabola_transformations",
+      "name": "Parabola Transformations",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "quadratic_functions"
+    },
+    {
+      "id": "parabola_features",
+      "name": "Parabola Features: Vertex, Axis, Intercepts",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "quadratic_functions"
+    },
+    {
+      "id": "exponential_graphs",
+      "name": "Exponential Graphs",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "exponential_functions"
+    },
+    {
+      "id": "hyperbola_graphs",
+      "name": "Hyperbola: y = k/x",
+      "strand": "Algebra",
+      "year_introduced": 10,
+      "category": "other_functions"
+    },
+    {
+      "id": "angle_types",
+      "name": "Angle Types & Notation",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "angles"
+    },
+    {
+      "id": "angle_revolution",
+      "name": "Angles at a Point & Revolution",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "angles"
+    },
+    {
+      "id": "angle_straight_line",
+      "name": "Angles on a Straight Line",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "angles"
+    },
+    {
+      "id": "angle_vertically_opposite",
+      "name": "Vertically Opposite Angles",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "angles"
+    },
+    {
+      "id": "parallel_corresponding",
+      "name": "Corresponding Angles",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "parallel_lines"
+    },
+    {
+      "id": "parallel_alternate",
+      "name": "Alternate Angles",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "parallel_lines"
+    },
+    {
+      "id": "parallel_co_interior",
+      "name": "Co-interior Angles",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "parallel_lines"
+    },
+    {
+      "id": "triangle_angle_sum",
+      "name": "Triangle Angle Sum",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "triangles"
+    },
+    {
+      "id": "triangle_exterior",
+      "name": "Triangle Exterior Angles",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "triangles"
+    },
+    {
+      "id": "triangle_types",
+      "name": "Triangle Classification",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "triangles"
+    },
+    {
+      "id": "quadrilateral_properties",
+      "name": "Quadrilateral Properties",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "polygons"
+    },
+    {
+      "id": "polygon_angle_sum",
+      "name": "Polygon Interior Angle Sum",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "polygons"
+    },
+    {
+      "id": "polygon_exterior",
+      "name": "Polygon Exterior Angles",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "polygons"
+    },
+    {
+      "id": "congruence_concept",
+      "name": "Congruence: Concept",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "congruence"
+    },
+    {
+      "id": "congruence_tests",
+      "name": "Congruence Tests: SSS, SAS, AAS, RHS",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "congruence"
+    },
+    {
+      "id": "congruence_proofs",
+      "name": "Congruence Proofs",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "congruence"
+    },
+    {
+      "id": "similarity_concept",
+      "name": "Similarity: Concept & Scale Factor",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "similarity"
+    },
+    {
+      "id": "similarity_tests",
+      "name": "Similarity Tests: AAA, SAS, SSS",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "similarity"
+    },
+    {
+      "id": "similarity_triangles_proofs",
+      "name": "Similar Triangle Proofs",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "similarity"
+    },
+    {
+      "id": "pythagoras_theorem",
+      "name": "Pythagoras' Theorem",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "pythagoras"
+    },
+    {
+      "id": "pythagoras_3d",
+      "name": "Pythagoras in 3D",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "pythagoras"
+    },
+    {
+      "id": "trig_ratios",
+      "name": "Trigonometric Ratios: sin, cos, tan",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "trigonometry"
+    },
+    {
+      "id": "trig_finding_sides",
+      "name": "Trigonometry: Finding Sides",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "trigonometry"
+    },
+    {
+      "id": "trig_finding_angles",
+      "name": "Trigonometry: Finding Angles",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "trigonometry"
+    },
+    {
+      "id": "trig_exact_values",
+      "name": "Exact Trigonometric Values",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "trigonometry"
+    },
+    {
+      "id": "trig_obtuse",
+      "name": "Trigonometry: Obtuse Angles",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "trigonometry"
+    },
+    {
+      "id": "sine_rule",
+      "name": "Sine Rule",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "trigonometry"
+    },
+    {
+      "id": "cosine_rule",
+      "name": "Cosine Rule",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "trigonometry"
+    },
+    {
+      "id": "area_triangle_trig",
+      "name": "Area of Triangle: Using Trigonometry",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "trigonometry"
+    },
+    {
+      "id": "bearings",
+      "name": "Bearings",
+      "strand": "Geometry",
+      "year_introduced": 9,
+      "category": "applications"
+    },
+    {
+      "id": "circle_properties",
+      "name": "Circle Properties: Radius, Diameter, Chord",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "circles"
+    },
+    {
+      "id": "circle_theorems",
+      "name": "Circle Theorems",
+      "strand": "Geometry",
+      "year_introduced": 10,
+      "category": "circles"
+    },
+    {
+      "id": "transformations_translation",
+      "name": "Translations",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "transformations"
+    },
+    {
+      "id": "transformations_reflection",
+      "name": "Reflections",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "transformations"
+    },
+    {
+      "id": "transformations_rotation",
+      "name": "Rotations",
+      "strand": "Geometry",
+      "year_introduced": 7,
+      "category": "transformations"
+    },
+    {
+      "id": "transformations_dilation",
+      "name": "Dilations/Enlargements",
+      "strand": "Geometry",
+      "year_introduced": 8,
+      "category": "transformations"
+    },
+    {
+      "id": "units_length",
+      "name": "Units: Length Conversions",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "units"
+    },
+    {
+      "id": "units_area",
+      "name": "Units: Area Conversions",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "units"
+    },
+    {
+      "id": "units_volume",
+      "name": "Units: Volume Conversions",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "units"
+    },
+    {
+      "id": "perimeter_basic",
+      "name": "Perimeter: Basic Shapes",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "perimeter"
+    },
+    {
+      "id": "perimeter_composite",
+      "name": "Perimeter: Composite Shapes",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "perimeter"
+    },
+    {
+      "id": "circumference",
+      "name": "Circumference of Circle",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "circles"
+    },
+    {
+      "id": "arc_length",
+      "name": "Arc Length",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "circles"
+    },
+    {
+      "id": "area_rectangle",
+      "name": "Area: Rectangles & Squares",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "area"
+    },
+    {
+      "id": "area_triangle",
+      "name": "Area: Triangles",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "area"
+    },
+    {
+      "id": "area_parallelogram",
+      "name": "Area: Parallelograms",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "area"
+    },
+    {
+      "id": "area_trapezium",
+      "name": "Area: Trapeziums",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "area"
+    },
+    {
+      "id": "area_circle",
+      "name": "Area: Circles",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "area"
+    },
+    {
+      "id": "area_sector",
+      "name": "Area: Sectors",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "area"
+    },
+    {
+      "id": "area_composite",
+      "name": "Area: Composite Shapes",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "area"
+    },
+    {
+      "id": "surface_area_prism",
+      "name": "Surface Area: Prisms",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "surface_area"
+    },
+    {
+      "id": "surface_area_cylinder",
+      "name": "Surface Area: Cylinders",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "surface_area"
+    },
+    {
+      "id": "surface_area_pyramid",
+      "name": "Surface Area: Pyramids",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "surface_area"
+    },
+    {
+      "id": "surface_area_cone",
+      "name": "Surface Area: Cones",
+      "strand": "Measurement",
+      "year_introduced": 10,
+      "category": "surface_area"
+    },
+    {
+      "id": "surface_area_sphere",
+      "name": "Surface Area: Spheres",
+      "strand": "Measurement",
+      "year_introduced": 10,
+      "category": "surface_area"
+    },
+    {
+      "id": "volume_prism",
+      "name": "Volume: Prisms",
+      "strand": "Measurement",
+      "year_introduced": 8,
+      "category": "volume"
+    },
+    {
+      "id": "volume_cylinder",
+      "name": "Volume: Cylinders",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "volume"
+    },
+    {
+      "id": "volume_pyramid",
+      "name": "Volume: Pyramids",
+      "strand": "Measurement",
+      "year_introduced": 9,
+      "category": "volume"
+    },
+    {
+      "id": "volume_cone",
+      "name": "Volume: Cones",
+      "strand": "Measurement",
+      "year_introduced": 10,
+      "category": "volume"
+    },
+    {
+      "id": "volume_sphere",
+      "name": "Volume: Spheres",
+      "strand": "Measurement",
+      "year_introduced": 10,
+      "category": "volume"
+    },
+    {
+      "id": "time_calculations",
+      "name": "Time: Calculations & Conversions",
+      "strand": "Measurement",
+      "year_introduced": 7,
+      "category": "time"
+    },
+    {
+      "id": "data_types",
+      "name": "Data Types: Categorical & Numerical",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "data"
+    },
+    {
+      "id": "data_collection",
+      "name": "Data Collection Methods",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "data"
+    },
+    {
+      "id": "frequency_tables",
+      "name": "Frequency Tables",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "organisation"
+    },
+    {
+      "id": "grouped_data",
+      "name": "Grouped Data & Class Intervals",
+      "strand": "Statistics",
+      "year_introduced": 8,
+      "category": "organisation"
+    },
+    {
+      "id": "bar_charts",
+      "name": "Bar Charts & Column Graphs",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "display"
+    },
+    {
+      "id": "histograms",
+      "name": "Histograms",
+      "strand": "Statistics",
+      "year_introduced": 8,
+      "category": "display"
+    },
+    {
+      "id": "pie_charts",
+      "name": "Pie Charts",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "display"
+    },
+    {
+      "id": "line_graphs",
+      "name": "Line Graphs",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "display"
+    },
+    {
+      "id": "stem_leaf",
+      "name": "Stem-and-Leaf Plots",
+      "strand": "Statistics",
+      "year_introduced": 8,
+      "category": "display"
+    },
+    {
+      "id": "dot_plots",
+      "name": "Dot Plots",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "display"
+    },
+    {
+      "id": "scatter_plots",
+      "name": "Scatter Plots",
+      "strand": "Statistics",
+      "year_introduced": 9,
+      "category": "display"
+    },
+    {
+      "id": "box_plots",
+      "name": "Box Plots",
+      "strand": "Statistics",
+      "year_introduced": 9,
+      "category": "display"
+    },
+    {
+      "id": "mean",
+      "name": "Mean",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "central_tendency"
+    },
+    {
+      "id": "median",
+      "name": "Median",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "central_tendency"
+    },
+    {
+      "id": "mode",
+      "name": "Mode",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "central_tendency"
+    },
+    {
+      "id": "mean_grouped",
+      "name": "Mean from Grouped Data",
+      "strand": "Statistics",
+      "year_introduced": 8,
+      "category": "central_tendency"
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "strand": "Statistics",
+      "year_introduced": 7,
+      "category": "spread"
+    },
+    {
+      "id": "quartiles",
+      "name": "Quartiles",
+      "strand": "Statistics",
+      "year_introduced": 9,
+      "category": "spread"
+    },
+    {
+      "id": "iqr",
+      "name": "Interquartile Range",
+      "strand": "Statistics",
+      "year_introduced": 9,
+      "category": "spread"
+    },
+    {
+      "id": "outliers",
+      "name": "Outliers",
+      "strand": "Statistics",
+      "year_introduced": 10,
+      "category": "spread"
+    },
+    {
+      "id": "standard_deviation",
+      "name": "Standard Deviation",
+      "strand": "Statistics",
+      "year_introduced": 10,
+      "category": "spread"
+    },
+    {
+      "id": "correlation",
+      "name": "Correlation",
+      "strand": "Statistics",
+      "year_introduced": 10,
+      "category": "bivariate"
+    },
+    {
+      "id": "line_of_best_fit",
+      "name": "Line of Best Fit",
+      "strand": "Statistics",
+      "year_introduced": 10,
+      "category": "bivariate"
+    },
+    {
+      "id": "probability_language",
+      "name": "Probability Language & Scale",
+      "strand": "Probability",
+      "year_introduced": 7,
+      "category": "basics"
+    },
+    {
+      "id": "sample_space",
+      "name": "Sample Space & Outcomes",
+      "strand": "Probability",
+      "year_introduced": 7,
+      "category": "basics"
+    },
+    {
+      "id": "theoretical_probability",
+      "name": "Theoretical Probability",
+      "strand": "Probability",
+      "year_introduced": 7,
+      "category": "single_events"
+    },
+    {
+      "id": "experimental_probability",
+      "name": "Experimental Probability",
+      "strand": "Probability",
+      "year_introduced": 7,
+      "category": "single_events"
+    },
+    {
+      "id": "complement_probability",
+      "name": "Complementary Events",
+      "strand": "Probability",
+      "year_introduced": 8,
+      "category": "single_events"
+    },
+    {
+      "id": "two_way_tables_prob",
+      "name": "Two-way Tables for Probability",
+      "strand": "Probability",
+      "year_introduced": 8,
+      "category": "representations"
+    },
+    {
+      "id": "venn_diagrams_prob",
+      "name": "Venn Diagrams for Probability",
+      "strand": "Probability",
+      "year_introduced": 8,
+      "category": "representations"
+    },
+    {
+      "id": "tree_diagrams",
+      "name": "Tree Diagrams",
+      "strand": "Probability",
+      "year_introduced": 9,
+      "category": "representations"
+    },
+    {
+      "id": "compound_and",
+      "name": "Compound Events: AND (Multiplication)",
+      "strand": "Probability",
+      "year_introduced": 9,
+      "category": "compound_events"
+    },
+    {
+      "id": "compound_or",
+      "name": "Compound Events: OR (Addition)",
+      "strand": "Probability",
+      "year_introduced": 9,
+      "category": "compound_events"
+    },
+    {
+      "id": "independent_events",
+      "name": "Independent Events",
+      "strand": "Probability",
+      "year_introduced": 9,
+      "category": "compound_events"
+    },
+    {
+      "id": "dependent_events",
+      "name": "Dependent Events",
+      "strand": "Probability",
+      "year_introduced": 10,
+      "category": "compound_events"
+    },
+    {
+      "id": "conditional_probability",
+      "name": "Conditional Probability",
+      "strand": "Probability",
+      "year_introduced": 10,
+      "category": "compound_events"
+    }
+  ],
+  "edges": [
+    {
+      "source": "nat_num_basic",
+      "target": "whole_num_ops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "whole_num_mult_div",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "whole_num_mult_div",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "place_value",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_mult_div",
+      "target": "factors_basic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "factors_basic",
+      "target": "primes_composite",
+      "type": "prerequisite"
+    },
+    {
+      "source": "primes_composite",
+      "target": "prime_factorisation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "prime_factorisation",
+      "target": "hcf_lcm",
+      "type": "prerequisite"
+    },
+    {
+      "source": "factors_basic",
+      "target": "hcf_lcm",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "integers_intro",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_intro",
+      "target": "integers_add_sub",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_add_sub",
+      "target": "integers_mult_div",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_mult_div",
+      "target": "integers_powers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_mult_div",
+      "target": "frac_concepts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "frac_simplify",
+      "type": "prerequisite"
+    },
+    {
+      "source": "hcf_lcm",
+      "target": "frac_simplify",
+      "type": "corequisite"
+    },
+    {
+      "source": "frac_simplify",
+      "target": "frac_compare_order",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "frac_add_sub_same",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_same",
+      "target": "frac_add_sub_related",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_related",
+      "target": "frac_add_sub_diff",
+      "type": "prerequisite"
+    },
+    {
+      "source": "hcf_lcm",
+      "target": "frac_add_sub_diff",
+      "type": "corequisite"
+    },
+    {
+      "source": "frac_simplify",
+      "target": "frac_mult",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_mult",
+      "target": "frac_div",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_diff",
+      "target": "mixed_numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_mult",
+      "target": "mixed_numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "place_value",
+      "target": "decimals_place",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_place",
+      "target": "decimals_compare",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_place",
+      "target": "decimals_add_sub",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_add_sub",
+      "target": "decimals_mult_whole",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_mult_whole",
+      "target": "decimals_mult_dec",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_mult_dec",
+      "target": "decimals_div",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "frac_dec_convert",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_place",
+      "target": "frac_dec_convert",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_div",
+      "target": "frac_dec_convert",
+      "type": "corequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "percent_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "percent_concept",
+      "target": "percent_frac_dec",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_dec_convert",
+      "target": "percent_frac_dec",
+      "type": "prerequisite"
+    },
+    {
+      "source": "percent_frac_dec",
+      "target": "percent_of_amount",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_mult_dec",
+      "target": "percent_of_amount",
+      "type": "corequisite"
+    },
+    {
+      "source": "percent_of_amount",
+      "target": "percent_increase_decrease",
+      "type": "prerequisite"
+    },
+    {
+      "source": "percent_increase_decrease",
+      "target": "percent_reverse",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "ratio_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "hcf_lcm",
+      "target": "ratio_simplify",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "ratio_simplify",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_simplify",
+      "target": "ratio_divide",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "rates_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "rates_concept",
+      "target": "rates_convert",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "proportion_direct",
+      "type": "prerequisite"
+    },
+    {
+      "source": "proportion_direct",
+      "target": "proportion_inverse",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_place",
+      "target": "scientific_notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_powers",
+      "target": "scientific_notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "scientific_notation",
+      "target": "standard_form_ops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "prime_factorisation",
+      "target": "surds_intro",
+      "type": "corequisite"
+    },
+    {
+      "source": "surds_intro",
+      "target": "surds_ops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_ops",
+      "target": "surds_rationalise",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_powers",
+      "target": "index_laws_positive",
+      "type": "prerequisite"
+    },
+    {
+      "source": "index_laws_positive",
+      "target": "index_laws_zero_neg",
+      "type": "prerequisite"
+    },
+    {
+      "source": "index_laws_zero_neg",
+      "target": "index_laws_fractional",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_intro",
+      "target": "index_laws_fractional",
+      "type": "corequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "alg_notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "alg_notation",
+      "target": "alg_substitution",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_mult_div",
+      "target": "alg_substitution",
+      "type": "corequisite"
+    },
+    {
+      "source": "alg_notation",
+      "target": "like_terms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "like_terms",
+      "target": "expand_single",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_single",
+      "target": "expand_binomial",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_binomial",
+      "target": "expand_special",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_single",
+      "target": "factor_common",
+      "type": "reinforcement"
+    },
+    {
+      "source": "factor_common",
+      "target": "factor_group",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_binomial",
+      "target": "factor_quadratic_monic",
+      "type": "reinforcement"
+    },
+    {
+      "source": "factor_quadratic_monic",
+      "target": "factor_quadratic_non_monic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_special",
+      "target": "factor_difference_squares",
+      "type": "reinforcement"
+    },
+    {
+      "source": "factor_common",
+      "target": "alg_fractions_simplify",
+      "type": "prerequisite"
+    },
+    {
+      "source": "factor_quadratic_monic",
+      "target": "alg_fractions_simplify",
+      "type": "corequisite"
+    },
+    {
+      "source": "alg_fractions_simplify",
+      "target": "alg_fractions_ops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_diff",
+      "target": "alg_fractions_ops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "alg_notation",
+      "target": "linear_eq_simple",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_simple",
+      "target": "linear_eq_two_step",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_two_step",
+      "target": "linear_eq_brackets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "expand_single",
+      "target": "linear_eq_brackets",
+      "type": "corequisite"
+    },
+    {
+      "source": "linear_eq_two_step",
+      "target": "linear_eq_both_sides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "like_terms",
+      "target": "linear_eq_both_sides",
+      "type": "corequisite"
+    },
+    {
+      "source": "linear_eq_both_sides",
+      "target": "linear_eq_fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_diff",
+      "target": "linear_eq_fractions",
+      "type": "corequisite"
+    },
+    {
+      "source": "factor_quadratic_monic",
+      "target": "quadratic_eq_factor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_brackets",
+      "target": "quadratic_eq_formula",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_ops",
+      "target": "quadratic_eq_formula",
+      "type": "corequisite"
+    },
+    {
+      "source": "expand_special",
+      "target": "quadratic_eq_complete_square",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_both_sides",
+      "target": "simultaneous_substitution",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_both_sides",
+      "target": "simultaneous_elimination",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_two_step",
+      "target": "inequalities_linear",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_compare",
+      "target": "inequalities_linear",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "coord_plane",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_intro",
+      "target": "coord_plane",
+      "type": "corequisite"
+    },
+    {
+      "source": "alg_notation",
+      "target": "linear_patterns",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "linear_graphs_table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_patterns",
+      "target": "linear_graphs_table",
+      "type": "corequisite"
+    },
+    {
+      "source": "linear_graphs_table",
+      "target": "linear_graphs_intercepts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_simple",
+      "target": "linear_graphs_intercepts",
+      "type": "corequisite"
+    },
+    {
+      "source": "linear_graphs_table",
+      "target": "gradient_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "gradient_concept",
+      "target": "linear_form_gradient_intercept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_graphs_intercepts",
+      "target": "linear_form_gradient_intercept",
+      "type": "corequisite"
+    },
+    {
+      "source": "linear_form_gradient_intercept",
+      "target": "linear_form_general",
+      "type": "prerequisite"
+    },
+    {
+      "source": "gradient_concept",
+      "target": "parallel_perpendicular",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "midpoint_distance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "midpoint_distance",
+      "type": "corequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "parabola_basic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "quadratic_eq_factor",
+      "target": "parabola_basic",
+      "type": "corequisite"
+    },
+    {
+      "source": "parabola_basic",
+      "target": "parabola_transformations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "quadratic_eq_complete_square",
+      "target": "parabola_transformations",
+      "type": "corequisite"
+    },
+    {
+      "source": "parabola_transformations",
+      "target": "parabola_features",
+      "type": "prerequisite"
+    },
+    {
+      "source": "index_laws_positive",
+      "target": "exponential_graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "exponential_graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "hyperbola_graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "proportion_inverse",
+      "target": "hyperbola_graphs",
+      "type": "corequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "angle_types",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "angle_revolution",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "angle_straight_line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_straight_line",
+      "target": "angle_vertically_opposite",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "parallel_corresponding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "parallel_alternate",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_straight_line",
+      "target": "parallel_co_interior",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_straight_line",
+      "target": "triangle_angle_sum",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_eq_two_step",
+      "target": "triangle_angle_sum",
+      "type": "corequisite"
+    },
+    {
+      "source": "triangle_angle_sum",
+      "target": "triangle_exterior",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "triangle_types",
+      "type": "prerequisite"
+    },
+    {
+      "source": "triangle_angle_sum",
+      "target": "quadrilateral_properties",
+      "type": "prerequisite"
+    },
+    {
+      "source": "parallel_corresponding",
+      "target": "quadrilateral_properties",
+      "type": "corequisite"
+    },
+    {
+      "source": "triangle_angle_sum",
+      "target": "polygon_angle_sum",
+      "type": "prerequisite"
+    },
+    {
+      "source": "polygon_angle_sum",
+      "target": "polygon_exterior",
+      "type": "prerequisite"
+    },
+    {
+      "source": "triangle_types",
+      "target": "congruence_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "congruence_concept",
+      "target": "congruence_tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "congruence_tests",
+      "target": "congruence_proofs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "similarity_concept",
+      "type": "prerequisite"
+    },
+    {
+      "source": "similarity_concept",
+      "target": "similarity_tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "similarity_tests",
+      "target": "similarity_triangles_proofs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "integers_powers",
+      "target": "pythagoras_theorem",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_intro",
+      "target": "pythagoras_theorem",
+      "type": "corequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "pythagoras_3d",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "trig_ratios",
+      "type": "prerequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "trig_ratios",
+      "type": "corequisite"
+    },
+    {
+      "source": "trig_ratios",
+      "target": "trig_finding_sides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_ratios",
+      "target": "trig_finding_angles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_ratios",
+      "target": "trig_exact_values",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_intro",
+      "target": "trig_exact_values",
+      "type": "corequisite"
+    },
+    {
+      "source": "trig_ratios",
+      "target": "trig_obtuse",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_finding_sides",
+      "target": "sine_rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_obtuse",
+      "target": "sine_rule",
+      "type": "corequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "cosine_rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_obtuse",
+      "target": "cosine_rule",
+      "type": "corequisite"
+    },
+    {
+      "source": "trig_finding_sides",
+      "target": "area_triangle_trig",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "bearings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "trig_finding_angles",
+      "target": "bearings",
+      "type": "corequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "circle_properties",
+      "type": "prerequisite"
+    },
+    {
+      "source": "circle_properties",
+      "target": "circle_theorems",
+      "type": "prerequisite"
+    },
+    {
+      "source": "congruence_proofs",
+      "target": "circle_theorems",
+      "type": "corequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "transformations_translation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "transformations_reflection",
+      "type": "prerequisite"
+    },
+    {
+      "source": "angle_types",
+      "target": "transformations_rotation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "transformations_rotation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "similarity_concept",
+      "target": "transformations_dilation",
+      "type": "corequisite"
+    },
+    {
+      "source": "decimals_place",
+      "target": "units_length",
+      "type": "prerequisite"
+    },
+    {
+      "source": "units_length",
+      "target": "units_area",
+      "type": "prerequisite"
+    },
+    {
+      "source": "units_area",
+      "target": "units_volume",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "perimeter_basic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "perimeter_basic",
+      "target": "perimeter_composite",
+      "type": "prerequisite"
+    },
+    {
+      "source": "perimeter_basic",
+      "target": "circumference",
+      "type": "prerequisite"
+    },
+    {
+      "source": "circle_properties",
+      "target": "circumference",
+      "type": "corequisite"
+    },
+    {
+      "source": "circumference",
+      "target": "arc_length",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "arc_length",
+      "type": "corequisite"
+    },
+    {
+      "source": "whole_num_mult_div",
+      "target": "area_rectangle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_rectangle",
+      "target": "area_triangle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_rectangle",
+      "target": "area_parallelogram",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_parallelogram",
+      "target": "area_trapezium",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_rectangle",
+      "target": "area_circle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "circle_properties",
+      "target": "area_circle",
+      "type": "corequisite"
+    },
+    {
+      "source": "area_circle",
+      "target": "area_sector",
+      "type": "prerequisite"
+    },
+    {
+      "source": "ratio_concept",
+      "target": "area_sector",
+      "type": "corequisite"
+    },
+    {
+      "source": "area_triangle",
+      "target": "area_composite",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_rectangle",
+      "target": "surface_area_prism",
+      "type": "prerequisite"
+    },
+    {
+      "source": "circumference",
+      "target": "surface_area_cylinder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surface_area_prism",
+      "target": "surface_area_cylinder",
+      "type": "corequisite"
+    },
+    {
+      "source": "area_triangle",
+      "target": "surface_area_pyramid",
+      "type": "prerequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "surface_area_pyramid",
+      "type": "corequisite"
+    },
+    {
+      "source": "arc_length",
+      "target": "surface_area_cone",
+      "type": "prerequisite"
+    },
+    {
+      "source": "pythagoras_theorem",
+      "target": "surface_area_cone",
+      "type": "corequisite"
+    },
+    {
+      "source": "area_circle",
+      "target": "surface_area_sphere",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_rectangle",
+      "target": "volume_prism",
+      "type": "prerequisite"
+    },
+    {
+      "source": "area_circle",
+      "target": "volume_cylinder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "volume_prism",
+      "target": "volume_pyramid",
+      "type": "prerequisite"
+    },
+    {
+      "source": "volume_cylinder",
+      "target": "volume_cone",
+      "type": "prerequisite"
+    },
+    {
+      "source": "volume_cylinder",
+      "target": "volume_sphere",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "time_calculations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "data_types",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_types",
+      "target": "data_collection",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "frequency_tables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frequency_tables",
+      "target": "grouped_data",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frequency_tables",
+      "target": "bar_charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "grouped_data",
+      "target": "histograms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "percent_of_amount",
+      "target": "pie_charts",
+      "type": "corequisite"
+    },
+    {
+      "source": "frequency_tables",
+      "target": "pie_charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "line_graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "line_graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "place_value",
+      "target": "stem_leaf",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "stem_leaf",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "dot_plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coord_plane",
+      "target": "scatter_plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "quartiles",
+      "target": "box_plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_add_sub",
+      "target": "mean",
+      "type": "prerequisite"
+    },
+    {
+      "source": "decimals_div",
+      "target": "mean",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "median",
+      "type": "prerequisite"
+    },
+    {
+      "source": "data_collection",
+      "target": "mode",
+      "type": "prerequisite"
+    },
+    {
+      "source": "mean",
+      "target": "mean_grouped",
+      "type": "prerequisite"
+    },
+    {
+      "source": "grouped_data",
+      "target": "mean_grouped",
+      "type": "prerequisite"
+    },
+    {
+      "source": "whole_num_ops",
+      "target": "range",
+      "type": "prerequisite"
+    },
+    {
+      "source": "median",
+      "target": "quartiles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "quartiles",
+      "target": "iqr",
+      "type": "prerequisite"
+    },
+    {
+      "source": "iqr",
+      "target": "outliers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "mean",
+      "target": "standard_deviation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "surds_intro",
+      "target": "standard_deviation",
+      "type": "corequisite"
+    },
+    {
+      "source": "scatter_plots",
+      "target": "correlation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "correlation",
+      "target": "line_of_best_fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "linear_form_gradient_intercept",
+      "target": "line_of_best_fit",
+      "type": "corequisite"
+    },
+    {
+      "source": "frac_concepts",
+      "target": "probability_language",
+      "type": "prerequisite"
+    },
+    {
+      "source": "nat_num_basic",
+      "target": "sample_space",
+      "type": "prerequisite"
+    },
+    {
+      "source": "sample_space",
+      "target": "theoretical_probability",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_simplify",
+      "target": "theoretical_probability",
+      "type": "corequisite"
+    },
+    {
+      "source": "theoretical_probability",
+      "target": "experimental_probability",
+      "type": "prerequisite"
+    },
+    {
+      "source": "theoretical_probability",
+      "target": "complement_probability",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frequency_tables",
+      "target": "two_way_tables_prob",
+      "type": "prerequisite"
+    },
+    {
+      "source": "theoretical_probability",
+      "target": "two_way_tables_prob",
+      "type": "corequisite"
+    },
+    {
+      "source": "theoretical_probability",
+      "target": "venn_diagrams_prob",
+      "type": "prerequisite"
+    },
+    {
+      "source": "sample_space",
+      "target": "tree_diagrams",
+      "type": "prerequisite"
+    },
+    {
+      "source": "theoretical_probability",
+      "target": "tree_diagrams",
+      "type": "prerequisite"
+    },
+    {
+      "source": "tree_diagrams",
+      "target": "compound_and",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_mult",
+      "target": "compound_and",
+      "type": "corequisite"
+    },
+    {
+      "source": "tree_diagrams",
+      "target": "compound_or",
+      "type": "prerequisite"
+    },
+    {
+      "source": "frac_add_sub_diff",
+      "target": "compound_or",
+      "type": "corequisite"
+    },
+    {
+      "source": "compound_and",
+      "target": "independent_events",
+      "type": "prerequisite"
+    },
+    {
+      "source": "independent_events",
+      "target": "dependent_events",
+      "type": "prerequisite"
+    },
+    {
+      "source": "dependent_events",
+      "target": "conditional_probability",
+      "type": "prerequisite"
+    }
+  ]
+}

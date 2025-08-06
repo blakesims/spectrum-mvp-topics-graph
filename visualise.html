@@ -1,0 +1,497 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Victorian Mathematics Curriculum Graph</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+
+      #controls {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        max-width: 300px;
+      }
+
+      #graph-container {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        height: 90vh;
+        position: relative;
+      }
+
+      .node {
+        cursor: pointer;
+      }
+
+      .node circle {
+        stroke: white;
+        stroke-width: 2px;
+      }
+
+      .node text {
+        font-size: 10px;
+        pointer-events: none;
+      }
+
+      .link {
+        fill: none;
+        stroke-opacity: 0.6;
+      }
+
+      .link.prerequisite {
+        stroke: #2e86ab;
+      }
+
+      .link.corequisite {
+        stroke: #a23b72;
+        stroke-dasharray: 5, 5;
+      }
+
+      .link.reinforcement {
+        stroke: #f18f01;
+        stroke-dasharray: 2, 2;
+      }
+
+      .tooltip {
+        position: absolute;
+        padding: 10px;
+        background: rgba(0, 0, 0, 0.8);
+        color: white;
+        border-radius: 5px;
+        font-size: 12px;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+
+      .legend {
+        margin-top: 20px;
+      }
+
+      .legend-item {
+        margin: 5px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .legend-color {
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        border-radius: 3px;
+      }
+
+      select,
+      input {
+        width: 100%;
+        padding: 5px;
+        margin: 5px 0;
+      }
+
+      #search-results {
+        margin-top: 10px;
+        max-height: 200px;
+        overflow-y: auto;
+      }
+
+      .search-result {
+        padding: 5px;
+        cursor: pointer;
+        border-radius: 3px;
+      }
+
+      .search-result:hover {
+        background: #e0e0e0;
+      }
+
+      .highlighted {
+        stroke: #ff0000 !important;
+        stroke-width: 3px !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="controls">
+      <h3>Controls</h3>
+
+      <label>Filter by Strand:</label>
+      <select id="strand-filter">
+        <option value="all">All Strands</option>
+        <option value="Number">Number</option>
+        <option value="Algebra">Algebra</option>
+        <option value="Geometry">Geometry</option>
+        <option value="Measurement">Measurement</option>
+        <option value="Statistics">Statistics</option>
+        <option value="Probability">Probability</option>
+      </select>
+
+      <label>Filter by Year:</label>
+      <select id="year-filter">
+        <option value="all">All Years</option>
+        <option value="7">Year 7</option>
+        <option value="8">Year 8</option>
+        <option value="9">Year 9</option>
+        <option value="10">Year 10</option>
+      </select>
+
+      <label>Search Topics:</label>
+      <input type="text" id="search-input" placeholder="Type to search..." />
+      <div id="search-results"></div>
+
+      <div class="legend">
+        <h4>Edge Types</h4>
+        <div class="legend-item">
+          <svg width="40" height="20">
+            <line
+              x1="0"
+              y1="10"
+              x2="40"
+              y2="10"
+              stroke="#2E86AB"
+              stroke-width="2"
+            />
+          </svg>
+          <span>Prerequisite</span>
+        </div>
+        <div class="legend-item">
+          <svg width="40" height="20">
+            <line
+              x1="0"
+              y1="10"
+              x2="40"
+              y2="10"
+              stroke="#A23B72"
+              stroke-width="2"
+              stroke-dasharray="5,5"
+            />
+          </svg>
+          <span>Corequisite</span>
+        </div>
+        <div class="legend-item">
+          <svg width="40" height="20">
+            <line
+              x1="0"
+              y1="10"
+              x2="40"
+              y2="10"
+              stroke="#F18F01"
+              stroke-width="2"
+              stroke-dasharray="2,2"
+            />
+          </svg>
+          <span>Reinforcement</span>
+        </div>
+      </div>
+
+      <div class="legend">
+        <h4>Strands</h4>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #ff6b6b"></div>
+          <span>Number</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #4ecdc4"></div>
+          <span>Algebra</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #45b7d1"></div>
+          <span>Geometry</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #96ceb4"></div>
+          <span>Measurement</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #ffeaa7"></div>
+          <span>Statistics</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #dda0dd"></div>
+          <span>Probability</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="graph-container"></div>
+    <div class="tooltip"></div>
+
+    <script>
+      // Load the graph data
+      fetch("vic_math_graph.json")
+        .then((response) => response.json())
+        .then((data) => initializeGraph(data));
+
+      function initializeGraph(graphData) {
+        const width = document.getElementById("graph-container").offsetWidth;
+        const height = document.getElementById("graph-container").offsetHeight;
+
+        const strandColors = {
+          Number: "#FF6B6B",
+          Algebra: "#4ECDC4",
+          Geometry: "#45B7D1",
+          Measurement: "#96CEB4",
+          Statistics: "#FFEAA7",
+          Probability: "#DDA0DD",
+        };
+
+        // Create SVG
+        const svg = d3
+          .select("#graph-container")
+          .append("svg")
+          .attr("width", width)
+          .attr("height", height);
+
+        // Create zoom behavior
+        const zoom = d3
+          .zoom()
+          .scaleExtent([0.1, 4])
+          .on("zoom", (event) => {
+            g.attr("transform", event.transform);
+          });
+
+        svg.call(zoom);
+
+        const g = svg.append("g");
+
+        // Create arrow markers
+        svg
+          .append("defs")
+          .selectAll("marker")
+          .data(["prerequisite", "corequisite", "reinforcement"])
+          .enter()
+          .append("marker")
+          .attr("id", (d) => `arrow-${d}`)
+          .attr("viewBox", "0 -5 10 10")
+          .attr("refX", 20)
+          .attr("refY", 0)
+          .attr("markerWidth", 8)
+          .attr("markerHeight", 8)
+          .attr("orient", "auto")
+          .append("path")
+          .attr("d", "M0,-5L10,0L0,5")
+          .attr("fill", (d) => {
+            const colors = {
+              prerequisite: "#2E86AB",
+              corequisite: "#A23B72",
+              reinforcement: "#F18F01",
+            };
+            return colors[d];
+          });
+
+        // Create force simulation
+        const simulation = d3
+          .forceSimulation(graphData.nodes)
+          .force(
+            "link",
+            d3
+              .forceLink(graphData.edges)
+              .id((d) => d.id)
+              .distance(100),
+          )
+          .force("charge", d3.forceManyBody().strength(-300))
+          .force("center", d3.forceCenter(width / 2, height / 2))
+          .force("collision", d3.forceCollide().radius(30));
+
+        // Create links
+        const link = g
+          .append("g")
+          .selectAll("path")
+          .data(graphData.edges)
+          .enter()
+          .append("path")
+          .attr("class", (d) => `link ${d.type}`)
+          .attr("marker-end", (d) => `url(#arrow-${d.type})`);
+
+        // Create nodes
+        const node = g
+          .append("g")
+          .selectAll(".node")
+          .data(graphData.nodes)
+          .enter()
+          .append("g")
+          .attr("class", "node")
+          .call(
+            d3
+              .drag()
+              .on("start", dragstarted)
+              .on("drag", dragged)
+              .on("end", dragended),
+          );
+
+        node
+          .append("circle")
+          .attr("r", 8)
+          .attr("fill", (d) => strandColors[d.strand]);
+
+        node
+          .append("text")
+          .attr("dx", 12)
+          .attr("dy", 4)
+          .text((d) =>
+            d.name.length > 30 ? d.name.substring(0, 30) + "..." : d.name,
+          );
+
+        // Tooltip
+        const tooltip = d3.select(".tooltip");
+
+        node
+          .on("mouseover", (event, d) => {
+            const prerequisites = graphData.edges
+              .filter((e) => e.target === d.id && e.type === "prerequisite")
+              .map((e) => graphData.nodes.find((n) => n.id === e.source).name);
+
+            const dependents = graphData.edges
+              .filter((e) => e.source === d.id && e.type === "prerequisite")
+              .map((e) => graphData.nodes.find((n) => n.id === e.target).name);
+
+            let tooltipHtml = `<strong>${d.name}</strong><br>
+                    Strand: ${d.strand}<br>
+                    Year: ${d.year_introduced}<br>
+                    Category: ${d.category}`;
+
+            if (prerequisites.length > 0) {
+              tooltipHtml += `<br><br><strong>Prerequisites:</strong><br>${prerequisites.join("<br>")}`;
+            }
+
+            if (dependents.length > 0) {
+              tooltipHtml += `<br><br><strong>Leads to:</strong><br>${dependents.join("<br>")}`;
+            }
+
+            tooltip
+              .html(tooltipHtml)
+              .style("left", event.pageX + 10 + "px")
+              .style("top", event.pageY - 10 + "px")
+              .style("opacity", 1);
+          })
+          .on("mouseout", () => {
+            tooltip.style("opacity", 0);
+          });
+
+        // Update positions on tick
+        simulation.on("tick", () => {
+          link.attr("d", (d) => {
+            const source = graphData.nodes.find((n) => n.id === d.source);
+            const target = graphData.nodes.find((n) => n.id === d.target);
+            return `M${source.x},${source.y} L${target.x},${target.y}`;
+          });
+
+          node.attr("transform", (d) => `translate(${d.x},${d.y})`);
+        });
+
+        // Drag functions
+        function dragstarted(event, d) {
+          if (!event.active) simulation.alphaTarget(0.3).restart();
+          d.fx = d.x;
+          d.fy = d.y;
+        }
+
+        function dragged(event, d) {
+          d.fx = event.x;
+          d.fy = event.y;
+        }
+
+        function dragended(event, d) {
+          if (!event.active) simulation.alphaTarget(0);
+          d.fx = null;
+          d.fy = null;
+        }
+
+        // Filters
+        document
+          .getElementById("strand-filter")
+          .addEventListener("change", (e) => {
+            const strand = e.target.value;
+            if (strand === "all") {
+              node.style("opacity", 1);
+              link.style("opacity", 0.6);
+            } else {
+              node.style("opacity", (d) => (d.strand === strand ? 1 : 0.1));
+              link.style("opacity", (d) => {
+                const source = graphData.nodes.find((n) => n.id === d.source);
+                const target = graphData.nodes.find((n) => n.id === d.target);
+                return source.strand === strand || target.strand === strand
+                  ? 0.6
+                  : 0.1;
+              });
+            }
+          });
+
+        document
+          .getElementById("year-filter")
+          .addEventListener("change", (e) => {
+            const year = e.target.value;
+            if (year === "all") {
+              node.style("opacity", 1);
+              link.style("opacity", 0.6);
+            } else {
+              node.style("opacity", (d) =>
+                d.year_introduced == year ? 1 : 0.1,
+              );
+              link.style("opacity", (d) => {
+                const source = graphData.nodes.find((n) => n.id === d.source);
+                const target = graphData.nodes.find((n) => n.id === d.target);
+                return source.year_introduced == year ||
+                  target.year_introduced == year
+                  ? 0.6
+                  : 0.1;
+              });
+            }
+          });
+
+        // Search functionality
+        document
+          .getElementById("search-input")
+          .addEventListener("input", (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            const results = graphData.nodes.filter((n) =>
+              n.name.toLowerCase().includes(searchTerm),
+            );
+
+            const resultsDiv = document.getElementById("search-results");
+            resultsDiv.innerHTML = "";
+
+            if (searchTerm && results.length > 0) {
+              results.forEach((result) => {
+                const div = document.createElement("div");
+                div.className = "search-result";
+                div.textContent = result.name;
+                div.onclick = () => {
+                  // Highlight the node
+                  node
+                    .select("circle")
+                    .classed("highlighted", (d) => d.id === result.id);
+
+                  // Center on the node
+                  const targetNode = graphData.nodes.find(
+                    (n) => n.id === result.id,
+                  );
+                  const transform = d3.zoomIdentity.translate(
+                    width / 2 - targetNode.x,
+                    height / 2 - targetNode.y,
+                  );
+
+                  svg
+                    .transition()
+                    .duration(750)
+                    .call(zoom.transform, transform);
+                };
+                resultsDiv.appendChild(div);
+              });
+            }
+          });
+      }
+    </script>
+  </body>
+</html>
